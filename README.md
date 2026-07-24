@@ -22,7 +22,7 @@ This profile is a work in progress *by design* — each of these lands here as i
 3. **AI flagship** — a deployed AI-powered product with measured evals, not vibes
 ## 📫 Reach me
  
-- LinkedIn: `your-linkedin-url-here`
+- LinkedIn: [`Linkedin Profile`](https://www.linkedin.com/in/mo7amedshawky)
 - Email: mo7ameds7awky@gmail.com
 ---
  
